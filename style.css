@@ -1,0 +1,107 @@
+/* Configurações Globais */
+body {
+    background-color: #bed2f5; /* Fundo azul claro (pedido) */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container-principal {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Espaço entre as duas caixas */
+    width: 100%;
+    max-width: 350px;
+}
+
+/* Estilo comum para as caixas */
+.caixa-maior,
+.caixa-menor {
+    background-color: #666666; /* Fundo cinza escuro (baseado na imagem) */
+    color: #ffffff; /* Texto branco (baseado na imagem) */
+    padding: 25px;
+    border-radius: 20px; /* Bordas arredondadas (baseado na imagem) */
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.caixa-maior h1 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.caixa-maior p {
+    margin-bottom: 5px;
+    font-size: 1.1em;
+}
+
+/* Estilo do Input (branco, como na imagem) */
+#input-cidade {
+    background-color: #ffffff;
+    color: #333333;
+    border: none;
+    border-radius: 15px; /* Borda arredondada (baseado na imagem) */
+    padding: 12px;
+    width: 90%;
+    font-size: 1em;
+    box-sizing: border-box; /* Garante que o padding não quebre o layout */
+    margin-bottom: 15px;
+}
+
+/* Estilo do Botão (azul escuro, como pedido) */
+#botao-buscar {
+    background-color: #0a2382; /* Azul escuro (pedido) */
+    color: #ffffff;
+    border: none;
+    border-radius: 15px; /* Borda arredondada (baseado na imagem) */
+    padding: 12px;
+    width: 90%;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#botao-buscar:hover {
+    background-color: #0e30b4; /* Um pouco mais claro no hover */
+}
+
+/* Caixa de Resultado */
+.caixa-menor {
+    /* Começa escondido e aparece com JS */
+    display: none; 
+}
+
+.caixa-menor h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    word-wrap: break-word; /* Evita que nomes de cidades longos quebrem o layout */
+}
+
+.caixa-menor #temperatura {
+    font-size: 2.5em; /* Tamanho grande (baseado na imagem) */
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.caixa-menor #icone-clima {
+    width: 100px;
+    height: 100px;
+    margin: 5px 0;
+    filter: drop-shadow(0 4px 4px rgba(0,0,0,0.3));
+}
+
+.caixa-menor #descricao-clima {
+    font-size: 1.4em;
+    margin: 10px 0;
+    text-transform: capitalize; /* Deixa a primeira letra maiúscula */
+}
+
+.caixa-menor #umidade {
+    font-size: 1.2em;
+    margin-bottom: 0;
+}
